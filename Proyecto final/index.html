@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La casa de las Alitas</title>
+    <link rel="stylesheet" href="../Proyecto final/css/stilos.css">
+   
+
+</head>
+<body>
+    
+    <div id="caja">
+
+
+        <header>
+            <nav class="cabecera">
+                
+                <img class="imagen-logo" src="../Proyecto final/images/LOGO DE PROYECTO FINAL.png" alt="imagen-logo">
+
+                <div class="menu">
+
+                    <a href="">Inicio</a>
+                    <a href="">Carta</a>
+                    <a href="">Nosotros</a>
+                    <a href="">Contactanos</a>
+                   
+                </div>
+
+            </nav>
+        </header>
+       <main>
+
+  <!-- ===== SLIDER / BANNER ===== -->
+  <section class="slider" aria-label="Promociones La Casa de las Alitas">
+    <div class="slider__wrap">
+
+      <!-- Sliders  -->
+      <div class="sliderbanner activo">
+        <img src="../Proyecto final/images/banner 1.jpg" alt="Alitas BBQ - La Casa de las Alitas">
+      </div>
+      <div class="sliderbanner">
+        <img src="../Proyecto final/images/banner 2.jpg" alt="Alitas BBQ - Dulce ahumadas">
+      </div>
+      <div class="sliderbanner">
+        <img src="../Proyecto final/images/banner 3.jpg" alt="Variedad de Alitas - Acevichadas y Orientales">
+      </div>
+      
+      <!-- Botones -->
+      <button class="slider__btn prev" aria-label="Anterior">❮</button>
+      <button class="slider__btn next" aria-label="Siguiente">❯</button>
+
+      <!-- Indicadores -->
+      <div class="slider__puntos" aria-label="Indicadores del slider">
+        <button class="punto-slider activo" aria-label="Ir al slide 1"></button>
+        <button class="punto-slider" aria-label="Ir al slide 2"></button>
+        <button class="punto-slider" aria-label="Ir al slide 3"></button>
+        <button class="punto-slider" aria-label="Ir al slide 4"></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SECCIÓN DESTACADOS ===== -->
+  <section class="section">
+    <div class="contenedor">
+      <h2 class="titulo">Lo más pedido 🔥</h2>
+      <p class="subtitulo">Elige tu sabor favorito y acompáñalo con papas y salsas.</p>
+
+      <div class="productos">
+        <article class="producto">
+          <h3>Alitas BBQ</h3>
+          <p>Dulce-ahumadas, crujientes y jugosas.</p>
+          <span class="tag">Top</span>
+        </article>
+
+        <article class="producto">
+          <h3>Alitas Acevichadas</h3>
+          <p>Cítricas, cremositas y con toque picante.</p>
+          <span class="tag">Nuevo</span>
+        </article>
+
+        <article class="producto">
+          <h3>Alitas Orientales</h3>
+          <p>Soya, ajonjolí y sabor oriental irresistible.</p>
+          <span class="tag">Recomendado</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROMOS ===== -->
+  <section class="section section--alt" id="promos">
+    <div class="contenedor">
+      <h2 class="titulo">Promociones del día 💥</h2>
+      <p class="subtitulo">Combos perfectos para compartir con amigos o familia.</p>
+
+      <div class="promos">
+        <div class="promo">
+          <h3>Combo 1</h3>
+          <p>6 alitas + papas + 1 salsa</p>
+          <strong class="precio">S/ --</strong>
+        </div>
+        <div class="promo">
+          <h3>Combo 2</h3>
+          <p>12 alitas + papas + 2 salsas</p>
+          <strong class="precio">S/ --</strong>
+        </div>
+        <div class="promo">
+          <h3>Combo Burger</h3>
+          <p>Hamburguesa + papas + bebida</p>
+          <strong class="precio">S/ --</strong>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== POR QUÉ ELEGIRNOS ===== -->
+  <section class="section">
+    <div class="contenedor">
+      <h2 class="titulo">¿Por qué elegirnos? ⭐</h2>
+      <div class="caracteristicas">
+        <div class="item">
+          <h3>🔥 Salsas de la casa</h3>
+          <p>BBQ, acevichada y oriental con receta propia.</p>
+        </div>
+        <div class="item">
+          <h3>🍟 Porciones contundentes</h3>
+          <p>Ideal para compartir (o para darte el gusto tú solo).</p>
+        </div>
+        <div class="item">
+          <h3>🕒 Atención rápida</h3>
+          <p>Preparamos tu pedido al momento.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== LLAMADA A LA ACCIÓN FINAL ===== -->
+  <section class="promo-final">
+    <div class="contenedor promo-final__box">
+      <div>
+        <h2>¿Listo para pedir? 🍗</h2>
+        <p>Haz tu pedido por WhatsApp y disfruta en casa.</p>
+      </div>
+      <a class="promo-final__btn" target="_blank" rel="noopener"
+         href="https://wa.me/51999999999?text=Hola%20La%20Casa%20de%20las%20Alitas%2C%20quisiera%20hacer%20un%20pedido.">
+        Pedir por WhatsApp
+      </a>
+    </div>
+  </section>
+
+</main>
+
+    </div>
+<script>
+    
+  const slides = document.querySelectorAll(".sliderbanner");
+  const dots = document.querySelectorAll(".punto-slider");
+  const prev = document.querySelector(".slider__btn.prev");
+  const next = document.querySelector(".slider__btn.next");
+
+  let current = 0;
+
+  function showSlide(i){
+    slides.forEach(s => s.classList.remove("activo"));
+    dots.forEach(d => d.classList.remove("activo"));
+
+    slides[i].classList.add("activo");
+    dots[i].classList.add("activo");
+
+    current = i;
+  }
+
+  next.addEventListener("click", () => {
+    let i = current + 1;
+    if (i >= slides.length) i = 0;
+    showSlide(i);
+  });
+
+  prev.addEventListener("click", () => {
+    let i = current - 1;
+    if (i < 0) i = slides.length - 1;
+    showSlide(i);
+  });
+
+  dots.forEach((dot, i) => {
+    dot.addEventListener("click", () => showSlide(i));
+  });
+
+  setInterval(() => {
+    let i = current + 1;
+    if (i >= slides.length) i = 0;
+    showSlide(i);
+  }, 4000);
+
+</script>
+
+</body>
+</html>
